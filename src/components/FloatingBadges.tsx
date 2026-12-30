@@ -21,7 +21,7 @@ const BADGES: Badge[] = [
   },
   {
     icon: FolderGit2,
-    title: "5 Projects Shipped",
+    title: "Projects Shipped",
     subtitle: "ML · Full-Stack · Mobile",
     className: "top-1/2 right-0 -translate-y-1/2 translate-x-[calc(100%+1.75rem)]",
     floatDuration: 6.5,

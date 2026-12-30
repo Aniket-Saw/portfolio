@@ -30,49 +30,43 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "AI-Powered EEG Analysis for Neurodegenerative Disease Classification",
-    status: "Ongoing",
-    stack: ["Python", "TensorFlow", "Autoencoders", "Bidirectional LSTM", "Signal Processing"],
+    title: "GitHub Repository Code Chatter — RAG System",
+    stack: ["RAG", "Gemini API", "ChromaDB", "AST Parsing", "Semantic Search"],
     bullets: [
-      "Architected a hybrid deep learning model (Autoencoder + Bidirectional LSTM) to classify Alzheimer's Disease, Frontotemporal Dementia, and Cognitively Normal subjects from resting-state EEG signals across 3 classes.",
-      "Processed 19-channel EEG data (500 Hz) using Artifact Subspace Reconstruction (ASR) and 0.5–45 Hz band-pass filtering to remove signal noise and motion artifacts.",
-      "Engineered a feature extraction pipeline segmenting signals into overlapping epochs and fusing compressed Autoencoder embeddings with domain features (Spectral Entropy, multi-band power — Alpha/Beta/Gamma).",
-    ],
-  },
-  {
-    title: "Predicting Appreciation of the Indian Rupee",
-    stack: ["XGBoost", "Pandas", "Streamlit", "Time-Series Forecasting"],
-    bullets: [
-      "Developed a predictive ML model using XGBoost on time-series financial and macroeconomic data, benchmarked against a naive baseline for directional accuracy.",
-      "Engineered technical indicator features from raw market data and deployed the model via an interactive Streamlit dashboard for real-time inference.",
+      "Engineered a RAG-based system enabling natural-language querying of entire GitHub repositories (LLM / generative AI application).",
+      "Built an AST-based chunking pipeline with Gemini embeddings and a ChromaDB vector store for semantic retrieval.",
+      "Implemented multi-hop retrieval with the Gemini LLM API, grounding answers in source file and line references.",
     ],
     github: "https://github.com/Aniket-Saw",
   },
   {
-    title: "Intelligent Personal Finance Manager",
-    stack: ["Python", "Scikit-learn", "FastAPI", "SQLite"],
+    title: "Chest X-Ray Pneumonia Classification",
+    stack: ["TensorFlow", "EfficientNetB0", "Transfer Learning", "Computer Vision"],
     bullets: [
-      "Built a Random Forest + TF-IDF NLP pipeline for automated transaction categorization.",
-      "Developed asynchronous FastAPI endpoints for real-time CRUD operations and model inference at scale.",
-      "Architected a SQLite schema and engineered multi-dimensional Pandas features; built an interactive JS dashboard visualizing fixed vs. variable spending trends.",
-    ],
-  },
-  {
-    title: "Suraksham",
-    stack: ["Flutter", "Dart", "Firebase", "Google Gemini API"],
-    bullets: [
-      "Integrated the Google Gemini API with prompt-engineered safety queries to power a context-aware conversational AI chatbot for emergency response.",
-      "Consumed real-time REST APIs (weather, seismic alerts); managed app state with Provider and secured user profiles via Firebase Authentication.",
+      "Fine-tuned EfficientNetB0, achieving 88.4% accuracy, 97.4% pneumonia recall, and 0.968 AUC-ROC on a stratified test set.",
+      "Handled 3:1 class imbalance with binary focal loss, transfer learning, and learning-rate scheduling.",
+      "Validated predictions with Grad-CAM explainability; guarded against threshold overfitting and data leakage.",
     ],
     github: "https://github.com/Aniket-Saw",
   },
   {
-    title: "CamDrop",
-    stack: ["Python", "FastAPI", "PostgreSQL", "Supabase"],
+    title: "AI-Enabled EEG Diagnostics (Group Project)",
+    stack: ["Python", "PyTorch", "MNE-Python", "FastAPI", "React", "RAG", "XAI"],
     bullets: [
-      "Architected an offline-first PWA with a FastAPI backend for PostgreSQL state management and automated background media processing.",
-      "Implemented zero-data-loss local queuing via IndexedDB so uploads survive dropped connections.",
+      "Processed 7,437 EEG recordings (unstructured signal data) using filtering, artifact screening, and signal segmentation pipelines.",
+      "Developed EEGNet + PLV-informed Attention + BiLSTM deep learning models, achieving 68.54% accuracy.",
+      "Deployed XAI, BM25 retrieval, and LLM-powered PDF reporting in an end-to-end EEG analysis platform.",
     ],
+  },
+  {
+    title: "CamDrop (Digital Event Media Aggregator)",
+    stack: ["Python", "FastAPI", "PWA", "PostgreSQL", "Supabase"],
+    bullets: [
+      "Architected an offline-first Progressive Web App (PWA) enabling gamified event photography via dynamic QR codes, bypassing native app installation.",
+      "Engineered a FastAPI backend for PostgreSQL state management, dynamic routing, and automated background ZIP compilation of event media.",
+      "Implemented local payload queuing using IndexedDB for zero-data-loss during network outages, synchronizing automatically to Supabase Storage upon reconnection.",
+    ],
+    github: "https://github.com/Aniket-Saw/CamDrop",
   },
 ];
 
@@ -85,19 +79,22 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
+    role: "SDE Intern",
+    org: "Ayritech",
+    period: "June 2026 – August 2026",
+    bullets: [
+      "Developed an LLM-driven conversational avatar agent with real-time speech, emotion, gesture, and lip-sync, integrating LLM APIs from the backend.",
+      "Built responsive UI and 3D avatar rendering with React Three Fiber and Three.js.",
+    ],
+  },
+  {
     role: "Web Developer Intern",
     org: "Dattaram Foundation",
     period: "Dec 2025 – Feb 2026",
     bullets: [
-      "Developed a full-stack SPA (React 18, TypeScript, Supabase, PostgreSQL) with role-based access control, payment processing (Razorpay), and a data visualization admin dashboard (Recharts, React Query).",
-    ],
-  },
-  {
-    role: "Creatives Head",
-    org: "NSS – VIT",
-    period: "Apr 2025 – Apr 2026",
-    bullets: [
-      "Led a creative team and directed operations for a 50-volunteer NSS residential camp, executing digital campaigns for intercollegiate events.",
+      "Developed a full-stack SPA using React 18, TypeScript, Vite, Tailwind CSS, and Framer Motion.",
+      "Architected a Supabase and PostgreSQL backend with secure user authentication and Role-Based Access Control (RBAC).",
+      "Built an admin dashboard with Recharts (data visualization), React Query, and React Router.",
     ],
   },
 ];
